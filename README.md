@@ -18,7 +18,7 @@
 ## 🧑‍💻 Автор
 ### Xpeawey
  - 💡 Fullstack Developer • Python & JavaScript Enthusiast
- - 🌐 zencode.su
+ - 🌐 [zencode.su](https://zencode.su)
 
 ---
 
