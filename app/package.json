@@ -1,0 +1,20 @@
+{
+  "name": "xchatty",
+  "version": "1.0.0",
+  "description": "XChatty online anonim chat",
+  "license": "ISC",
+  "author": "Xpeawey",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dist": "electron-builder --win --x64",
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^39.0.0",
+    "electron-packager": "^17.1.2"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
